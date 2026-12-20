@@ -10,7 +10,7 @@ const MEMBERS = [
 ];
 
 const EVENTS = [
-  { tanggal: '2027-01-10', nama: 'New Year Live', tempat: 'Rooftop Mall D', jam: '19.00 WIB' },
+  { tanggal: '2026-10-26', nama: 'KYUUCON 2026', tempat: 'BEC Mall Bandung' },
 ];
 
 const GALLERY = [
