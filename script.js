@@ -10,7 +10,7 @@ const MEMBERS = [
 ];
 
 const EVENTS = [
-  { tanggal: '2026-10-26', nama: 'KYUUCON 2026', tempat: 'BEC Mall Bandung' },
+  { tanggal: '2026-12-26', nama: 'KYUUCON 2026', tempat: 'BEC Mall Bandung' },
 ];
 
 const GALLERY = [
